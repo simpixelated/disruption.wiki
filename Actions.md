@@ -254,7 +254,7 @@ Actions are ways for the player to build their startup. They all have a time to 
 * Hacked / DDoS (lose users, delay feature dev, lose integrity)
 * Bitcoin Crash (lose % of funding)
 * New Restaurant Opens (bonus to dev happiness)
-* Top of Hacker News
+* Get featured on Mashable, Technorati, HackerNews, Product Hunt, Wired, Business Week, etc.
 * Employee Quits
 * Competitor Gains Traction
 * Top of iTunes

@@ -30,6 +30,14 @@ Actions are ways for the player to build their startup. They all have a time to 
 * R: 1+ feature
 * E: +1 dev happiness, ? buginess
 
+**Rent Co-working Space**
+
+**Rent Office Space**
+
+**Write Employee Handbook**
+* random chance to increase or decrease morale
+* enables private event: Press Releases Your Employee Handbook (again, good or bad for morale)
+
 **Setup Slack**
 * D: 1/2 sprint
 * C: founder time
@@ -99,6 +107,8 @@ Actions are ways for the player to build their startup. They all have a time to 
 * R: iOS/Android/Phonegap dev/language?
 * E: +1 buginess, +10 to funding chance
 
+**Create Open Source Library**
+
 #### 2. Validation
 
 **Hire QA Automation Engineer**
@@ -106,6 +116,8 @@ Actions are ways for the player to build their startup. They all have a time to 
 **Hire Software Architect**
 
 **Hire Growth Hacker**
+
+**Hire Data Scientist**
 
 **Hire Developer Activist**
 
@@ -123,6 +135,8 @@ Actions are ways for the player to build their startup. They all have a time to 
 * C: 0.3 sprint
 * R: QA Developer
 * E: +1 dev happiness, -1 bugginess
+
+**Bug Bash Sprint**
 
 **Setup Basecamp**
 * D: 1 sprint
@@ -170,6 +184,10 @@ Actions are ways for the player to build their startup. They all have a time to 
 **Hire Chief Technical Officer**
 
 **Hire Chief Financial Officer**
+
+**Stock Kitchen With Organic Farm to Table Produce**
+
+**Host Hackathon**
 
 **File Patent**
 * D: 4-8 sprints

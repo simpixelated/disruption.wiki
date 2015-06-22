@@ -258,6 +258,6 @@ Actions are ways for the player to build their startup. They all have a time to 
 * Employee Quits
 * Competitor Gains Traction
 * Top of iTunes
-* Employee Poached
+* Employee Poached (higher chance with lower morale, low salaries)
 * Forgot to Pay Federal Taxes
 * IRS Audit
